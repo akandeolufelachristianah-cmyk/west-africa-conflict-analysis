@@ -1,4 +1,4 @@
-# West Africa Conflicr Analysis (2005-2025)
+# West Africa Conflict Analysis (2005-2025)
 
 # Project Overview
 This project provides a comprehensive data-driven analysis of armed conflict trends across 15 West African countries over a 20-year period. Utilizing data from the ACLED (Armed Conflict Location & Event Data Project), the study visualizes the evolution of political violence, identifying key actors, geographic hotspots, and the shifting nature of conflict events.
